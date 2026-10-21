@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" role="img" aria-label="Sepehr Vahedi, software engineer in London. MSc at UCL, open to software engineering roles from September 2027.">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:15px}
+.ps1{fill:#4ade80} .cmd{fill:#e6edf3} .out{fill:#aab4c3} .hl{fill:#fbbf24} .title{fill:#8b95a7;font-size:12px} .cur{fill:#4ade80}
+@keyframes hide{from,to{opacity:0}} @keyframes blink{50%{opacity:0}}
+@keyframes k0{0%{clip-path:inset(0 100% 0 0)}44.44%{clip-path:inset(0 100% 0 0);animation-timing-function:steps(6,end)}100%{clip-path:inset(0 0 0 0)}}.l0{animation:k0 0.90s linear}.l1{animation:hide 1.25s step-end}@keyframes k2{0%{clip-path:inset(0 100% 0 0)}68.83%{clip-path:inset(0 100% 0 0);animation-timing-function:steps(11,end)}100%{clip-path:inset(0 0 0 0)}}.l2{animation:k2 2.47s linear}.l3{animation:hide 2.82s step-end}@keyframes k4{0%{clip-path:inset(0 100% 0 0)}70.02%{clip-path:inset(0 100% 0 0);animation-timing-function:steps(20,end)}100%{clip-path:inset(0 0 0 0)}}.l4{animation:k4 4.67s linear}.l5{animation:hide 5.02s step-end}.lc{animation:hide 5.47s step-end}.cur{animation:hide 5.47s step-end,blink 1s steps(1) 5.47s infinite}
+@media (prefers-reduced-motion:reduce){text,rect{animation:none!important}}
+</style>
+<rect width="880" height="250" rx="12" fill="#0b0e14" stroke="#222a38"/>
+<path d="M0 12a12 12 0 0 1 12-12h856a12 12 0 0 1 12 12v24H0z" fill="#121722"/>
+<circle cx="22" cy="18" r="6" fill="#ff5f57"/><circle cx="42" cy="18" r="6" fill="#febc2e"/><circle cx="62" cy="18" r="6" fill="#28c840"/>
+<text x="440" y="22" text-anchor="middle" class="title">sepehr@london: ~</text>
+<text x="26" y="78" class="ps1">sepehr@london:~$</text><text x="184" y="78" class="cmd l0">whoami</text><text x="26" y="104" class="out l1">Sepehr Vahedi · software engineer · London</text><text x="26" y="130" class="ps1">sepehr@london:~$</text><text x="184" y="130" class="cmd l2">cat now.txt</text><text x="26" y="156" class="out l3">MSc Software Systems Engineering @ UCL · open to SWE roles from Sep 2027</text><text x="26" y="182" class="ps1">sepehr@london:~$</text><text x="184" y="182" class="cmd l4">./highlights --top 3</text><text x="26" y="208" class="hl l5">54x model-server throughput · ETA error 24% → 19% · Codeforces CM 2075</text><text x="26" y="234" class="ps1 lc">sepehr@london:~$</text><rect x="186" y="219" width="10" height="19" class="cur"/>
+</svg>
