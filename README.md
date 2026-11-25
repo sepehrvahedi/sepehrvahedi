@@ -5,14 +5,18 @@ MSc Software Systems Engineering at UCL. Available full-time from September 2027
 
 [Website](https://sepehrvahedi.github.io) · [CV (PDF)](https://sepehrvahedi.github.io/assets/CV_Sepehr_Vahedi.pdf) · [LinkedIn](https://www.linkedin.com/in/sepehr-vahedi-8a8216216/) · [Email](mailto:sepehr.vahedi@gmail.com) · [Codeforces](https://codeforces.com/profile/Bruuh.)
 
-I make production systems measurably faster, then prove they still give the same answers. I spent nearly four years at **Tapsi**, a ride-hailing and delivery super app with 10M+ monthly users, going from co-op student to Senior Software Engineer. I now work part-time at **PillSorted**, building an LLM agent that answers patients' questions from their own pharmacy records.
+I make production systems measurably faster, then prove they still give the same answers. I spent nearly four years at **Tapsi**, a ride-hailing and delivery super app with 10M+ monthly users, and was promoted to Senior Software Engineer in January 2024. I now work part-time at **PillSorted**, building Ask PillSorted (in development): an LLM agent that will answer patients' questions from their own pharmacy records.
+
+[![My website: my portrait drawn live as text, with Big Ben's clock showing London time](site.jpg)](https://sepehrvahedi.github.io)
+
+**[sepehrvahedi.github.io](https://sepehrvahedi.github.io)** draws my portrait as live text, then follows my career down a road from 2018 to London: tap a stop for the story and a live demo, from Dijkstra dispatch on a city map to the rate limiter I built at Tapsi.
 
 ### Selected results
 
 | Result | What changed |
 |--:|:--|
 | **54×** | ETA model-server throughput, 70 → 3,800 requests/s per pod; median latency at peak 866 → 62 ms; outputs identical on 19,200 replayed requests |
-| **24%&nbsp;→&nbsp;19%** | delivery ETA error, after leading the team's first ML models into production with a data scientist |
+| **24%&nbsp;→&nbsp;19%** | delivery ETA error (MAPE), after leading the team's first ML models into production with a data scientist |
 | **−45%** | infrastructure cost, from a zero-downtime rewrite of the ride-request service (Node.js → Kotlin, Spring Boot, Project Reactor) |
 | **2×** | daily deliveries, after an event-sourced Kafka backend for multi-delivery orders, built in a team of three |
 | **6&nbsp;weeks** | to deliver a new school-transport backend for 12,000+ students, with one other engineer |
