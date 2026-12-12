@@ -27,7 +27,7 @@ I make production systems measurably faster, then prove they still give the same
 
 **[clackless](https://github.com/sepehrvahedi/clackless)**: removes keyboard noise from live calls on Teams, Zoom and Meet, on Windows, macOS and Linux. Typing while nobody talks gets 50+ dB quieter, with about 0.1 s of delay.
 
-**[testgen-council](https://github.com/sepehrvahedi/testgen-council)**: my BSc thesis. Three LLMs write unit tests together: 84.6% line and 92.5% branch coverage on 135 functions, against 49% line coverage for the best single model.
+**[testgen-council](https://github.com/sepehrvahedi/testgen-council)**: my BSc thesis. Three LLMs write unit tests together: 86% statement coverage on 135 Python functions and 79% branch coverage on the 82 that have branches; role prompts made no measurable difference.
 
 **[grad-tracker](https://github.com/sepehrvahedi/grad-tracker)**: every UK graduate role, ranked against your CV on your own laptop. A rule-based scorer that agrees with an LLM at 0.83 rank correlation, in under a second.
 
